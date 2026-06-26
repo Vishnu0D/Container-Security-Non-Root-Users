@@ -1,0 +1,9 @@
+==> D6 Container Security & Non-Root Users	
+==> Objective
+    Understand container security and least-privilege principles.
+==> Build Docker Image
+    docker build -t secure-python
+==> Run the Docker Container
+    docker run secure-python
+==> Check the Users 
+    docker run --rm --entrypoint whoami secure-python
